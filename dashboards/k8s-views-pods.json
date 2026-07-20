@@ -54,7 +54,7 @@
         "builtIn": 1,
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": true,
@@ -71,7 +71,7 @@
       {
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": false,
@@ -89,7 +89,7 @@
       {
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": false,
@@ -128,7 +128,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -176,7 +176,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -193,7 +193,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -247,7 +247,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -264,7 +264,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -312,7 +312,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -329,7 +329,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -377,7 +377,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -396,7 +396,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -476,7 +476,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -493,7 +493,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -543,7 +543,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -560,7 +560,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Panel only works when a single pod is selected.",
       "fieldConfig": {
@@ -614,7 +614,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -645,7 +645,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -705,7 +705,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -722,7 +722,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -778,7 +778,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -795,7 +795,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -855,7 +855,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -872,7 +872,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -928,7 +928,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -945,7 +945,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1042,7 +1042,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1057,7 +1057,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1072,7 +1072,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1086,7 +1086,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1100,7 +1100,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1115,7 +1115,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1222,7 +1222,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1320,7 +1320,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1333,7 +1333,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "expr": "sum(rate(container_cpu_usage_seconds_total{namespace=\"$namespace\", pod=~\"$pod\", image!=\"\", cluster=\"$cluster\"}[$__rate_interval])) by (container) / sum(kube_pod_container_resource_limits{namespace=\"$namespace\", pod=~\"$pod\", resource=\"cpu\", job=~\"$job\", cluster=\"$cluster\"} and on(namespace, pod) max by (namespace, pod) (kube_pod_status_phase{phase=\"Running\", namespace=\"$namespace\", pod=~\"$pod\", job=~\"$job\", cluster=\"$cluster\"} == 1)) by (container)",
@@ -1349,7 +1349,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1451,7 +1451,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1464,7 +1464,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "expr": "sum(container_memory_working_set_bytes{namespace=\"$namespace\", pod=~\"$pod\", image!=\"\", cluster=\"$cluster\"}) by (container) / sum(kube_pod_container_resource_limits{namespace=\"$namespace\", pod=~\"$pod\", resource=\"memory\", job=~\"$job\", cluster=\"$cluster\"} and on(namespace, pod) max by (namespace, pod) (kube_pod_status_phase{phase=\"Running\", namespace=\"$namespace\", pod=~\"$pod\", job=~\"$job\", cluster=\"$cluster\"} == 1)) by (container)",
@@ -1480,7 +1480,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1589,7 +1589,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1606,7 +1606,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1698,7 +1698,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1715,7 +1715,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "",
       "fieldConfig": {
@@ -1810,7 +1810,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1840,7 +1840,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1926,7 +1926,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -1943,7 +1943,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2029,7 +2029,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": true,
@@ -2046,7 +2046,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2142,7 +2142,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2212,7 +2212,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2303,7 +2303,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2380,7 +2380,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2464,7 +2464,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "sum(rate(container_network_receive_bytes_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2475,7 +2475,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "- sum(rate(container_network_transmit_bytes_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2490,7 +2490,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2574,7 +2574,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "sum(rate(container_network_receive_packets_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2585,7 +2585,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "- sum(rate(container_network_transmit_packets_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2600,7 +2600,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2684,7 +2684,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "sum(rate(container_network_receive_packets_dropped_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2695,7 +2695,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "- sum(rate(container_network_transmit_packets_dropped_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2710,7 +2710,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2794,7 +2794,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "sum(rate(container_network_receive_errors_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2805,7 +2805,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "exemplar": true,
           "expr": "- sum(rate(container_network_transmit_errors_total{namespace=\"$namespace\", pod=~\"$pod\", cluster=\"$cluster\"}[$__rate_interval]))",
@@ -2848,7 +2848,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_node_info,cluster)",
         "includeAll": false,
@@ -2872,7 +2872,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_pod_info{cluster=\"$cluster\"}, namespace)",
         "includeAll": false,
@@ -2896,7 +2896,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_pod_info{namespace=\"$namespace\", cluster=\"$cluster\"}, pod)",
         "includeAll": true,
@@ -2962,7 +2962,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_pod_info{namespace=\"$namespace\", cluster=\"$cluster\"},job)",
         "includeAll": false,
@@ -2990,5 +2990,6 @@
   "title": "Kubernetes / Views / Pods",
   "uid": "k8s_views_pods_v2",
   "version": 39,
-  "weekStart": ""
+  "weekStart": "",
+  "id": null
 }

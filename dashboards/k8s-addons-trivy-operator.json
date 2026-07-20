@@ -48,7 +48,7 @@
         "builtIn": 1,
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": true,
@@ -65,7 +65,7 @@
       {
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": false,
@@ -83,7 +83,7 @@
       {
         "datasource": {
           "type": "datasource",
-          "uid": "grafana"
+          "uid": "grafana_v2"
         },
         "enable": true,
         "hide": false,
@@ -111,7 +111,7 @@
       "collapsed": false,
       "datasource": {
         "type": "datasource",
-        "uid": "grafana"
+        "uid": "grafana_v2"
       },
       "gridPos": {
         "h": 1,
@@ -127,7 +127,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -178,7 +178,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -195,7 +195,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -246,7 +246,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -263,7 +263,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -314,7 +314,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -331,7 +331,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -382,7 +382,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -399,7 +399,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -450,7 +450,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -467,7 +467,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -518,7 +518,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -535,7 +535,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -614,7 +614,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -632,7 +632,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -787,7 +787,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -818,7 +818,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "",
       "fieldConfig": {
@@ -915,7 +915,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1024,7 +1024,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "description": "Require operator.metricsVulnIdEnabled: true",
       "fieldConfig": {
@@ -1142,7 +1142,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1256,7 +1256,7 @@
       "collapsed": false,
       "datasource": {
         "type": "datasource",
-        "uid": "grafana"
+        "uid": "grafana_v2"
       },
       "gridPos": {
         "h": 1,
@@ -1272,7 +1272,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1323,7 +1323,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1340,7 +1340,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1391,7 +1391,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1408,7 +1408,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1459,7 +1459,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1476,7 +1476,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1527,7 +1527,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1544,7 +1544,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1595,7 +1595,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1612,7 +1612,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1691,7 +1691,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1709,7 +1709,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1849,7 +1849,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1880,7 +1880,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1931,7 +1931,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -1948,7 +1948,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -1999,7 +1999,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2016,7 +2016,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2067,7 +2067,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2084,7 +2084,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2135,7 +2135,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2152,7 +2152,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2203,7 +2203,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2220,7 +2220,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2299,7 +2299,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2317,7 +2317,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2457,7 +2457,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2488,7 +2488,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${datasource}"
+        "uid": "${datasource}_v2"
       },
       "fieldConfig": {
         "defaults": {
@@ -2567,7 +2567,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${datasource}"
+            "uid": "${datasource}_v2"
           },
           "editorMode": "code",
           "exemplar": false,
@@ -2621,7 +2621,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_node_info,cluster)",
         "hide": 0,
@@ -2653,7 +2653,7 @@
         },
         "datasource": {
           "type": "prometheus",
-          "uid": "${datasource}"
+          "uid": "${datasource}_v2"
         },
         "definition": "label_values(kube_pod_info{cluster=\"$cluster\"}, namespace)",
         "hide": 0,
@@ -2729,5 +2729,6 @@
   "title": "Trivy Operator - Vulnerabilities",
   "uid": "security_trivy_operator_v2",
   "version": 16,
-  "weekStart": ""
+  "weekStart": "",
+  "id": null
 }
