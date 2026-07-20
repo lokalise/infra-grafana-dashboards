@@ -3029,7 +3029,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / Views / Namespaces",
-  "uid": "k8s_views_ns",
+  "uid": "k8s_views_ns_v2",
   "version": 46,
   "weekStart": ""
 }

@@ -4013,7 +4013,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / Views / Nodes",
-  "uid": "k8s_views_nodes",
+  "uid": "k8s_views_nodes_v2",
   "version": 40,
   "weekStart": ""
 }

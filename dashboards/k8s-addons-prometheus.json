@@ -3181,7 +3181,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Prometheus",
-  "uid": "k8s_addons_prometheus",
+  "uid": "k8s_addons_prometheus_v2",
   "version": 9,
   "weekStart": ""
 }

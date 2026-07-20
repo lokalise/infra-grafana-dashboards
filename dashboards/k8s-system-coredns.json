@@ -1192,7 +1192,7 @@
           "color": "rgba(255,0,255,0.7)"
         },
         "filterValues": {
-          "le": 1e-9
+          "le": 1E-9
         },
         "legend": {
           "show": true
@@ -1272,7 +1272,7 @@
           "color": "rgba(255,0,255,0.7)"
         },
         "filterValues": {
-          "le": 1e-9
+          "le": 1E-9
         },
         "legend": {
           "show": true
@@ -1352,7 +1352,7 @@
           "color": "rgba(255,0,255,0.7)"
         },
         "filterValues": {
-          "le": 1e-9
+          "le": 1E-9
         },
         "legend": {
           "show": true
@@ -1594,7 +1594,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / System / CoreDNS",
-  "uid": "k8s_system_coredns",
+  "uid": "k8s_system_coredns_v2",
   "version": 22,
   "weekStart": ""
 }
