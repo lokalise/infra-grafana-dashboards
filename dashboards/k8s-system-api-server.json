@@ -1416,7 +1416,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / System / API Server",
-  "uid": "k8s_system_apisrv_v2",
+  "uid": "k8s_system_apisrv",
   "version": 21,
   "weekStart": ""
 }

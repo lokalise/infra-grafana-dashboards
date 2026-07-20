@@ -3141,7 +3141,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / Views / Global",
-  "uid": "k8s_views_global_v2",
+  "uid": "k8s_views_global",
   "version": 45,
   "weekStart": ""
 }

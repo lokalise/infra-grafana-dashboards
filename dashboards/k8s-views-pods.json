@@ -2988,7 +2988,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Kubernetes / Views / Pods",
-  "uid": "k8s_views_pods_v2",
+  "uid": "k8s_views_pods",
   "version": 39,
   "weekStart": ""
 }
